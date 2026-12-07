@@ -5,10 +5,6 @@ This project is developed as part of an Agile practical assignment to understand
 - Student A
 - Student B
 - Student C
-## Tools Used
-1. GitHub
-2. Agile Board
-3. Markdown
 ## Branching strategy
 -main:stable code
 -feature branches:individual features
